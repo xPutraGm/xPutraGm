@@ -1,5 +1,6 @@
 
-<!-- HEADER -->
+<!-- ==================== HEADER ==================== -->
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=190&section=header&text=Manggala%20Putra&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Independent%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
@@ -8,7 +9,8 @@
 
 </div>
 
-<!-- ABOUT -->
+<!-- ==================== ABOUT ==================== -->
+
 ## About Me
 
 Hey, I'm **Manggala Putra**, a developer from Indonesia who enjoys building software and exploring technology beyond the surface.
@@ -22,7 +24,8 @@ Currently focused on building applications, exploring new ideas, and continuousl
 - Enjoy experimenting with systems and open-source technologies.
 - Always learning, building, and exploring something new.
 
-<!-- CURRENT PROJECT -->
+<!-- ==================== CURRENT PROJECT ==================== -->
+
 ## Currently Building
 
 <div align="center">
@@ -37,8 +40,9 @@ A personal Android music application focused on thoughtful design, smooth playba
 
 </div>
 
-<!-- PROJECTS -->
-## Selected Projects
+<!-- ==================== PROJECTS ==================== -->
+
+## Featured Projects
 
 <table>
 <tr>
@@ -48,11 +52,24 @@ A personal Android music application focused on thoughtful design, smooth playba
 
 Custom recovery development for the ADVAN XTAB 8004.
 
-`Android` `Recovery` `System Development`
+`Android` `TWRP` `Recovery`
 
 [View Repository](https://github.com/xPutraGm/twrp_advan_xtab_8004)
 
 </td>
+<td width="50%" valign="top">
+
+### LineageOS for ADVAN XTAB 8004
+
+A custom Android ROM built from source for the ADVAN XTAB 8004.
+
+`Android 13` `LineageOS` `AOSP`
+
+**Status:** Repository Coming Soon
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### MindrayGO
@@ -64,8 +81,6 @@ A completed software development project.
 **Status:** Completed
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### Galvect
@@ -75,6 +90,8 @@ A personal software development project.
 **Status:** On Hold
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Portfolio
@@ -84,19 +101,29 @@ My personal portfolio website.
 **Status:** On Hold
 
 </td>
+<td width="50%" valign="top">
+
+### AUVRA
+
+A personal Android music application.
+
+**Status:** Private · In Development
+
+</td>
 </tr>
 </table>
 
-<!-- TECH STACK -->
+<!-- ==================== TECH STACK ==================== -->
+
 ## Technologies & Tools
 
 <div align="center">
 
-### Languages
+### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,lua,c,cpp,bash,html,css&theme=dark" />
 
-### Frameworks & Development
+### Frameworks & Build Tools
 
 <img src="https://skillicons.dev/icons?i=react,gradle,cmake&theme=dark" />
 
@@ -116,7 +143,45 @@ My personal portfolio website.
 
 </div>
 
-<!-- GITHUB ANALYTICS -->
+<!-- ==================== JOURNEY ==================== -->
+
+## Developer Journey
+
+<table>
+<tr>
+<td width="25%" valign="top">
+
+**01 · Exploration**
+
+Started exploring technology, software, and computer systems.
+
+</td>
+<td width="25%" valign="top">
+
+**02 · Experimentation**
+
+Explored Android customization, rooting, Linux, and system modifications.
+
+</td>
+<td width="25%" valign="top">
+
+**03 · System Development**
+
+Built custom recovery and a custom Android ROM for the ADVAN XTAB 8004.
+
+</td>
+<td width="25%" valign="top">
+
+**04 · Building Products**
+
+Working on applications, independent projects, and improving software engineering skills.
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== GITHUB STATS ==================== -->
+
 ## GitHub Analytics
 
 <div align="center">
@@ -131,7 +196,18 @@ My personal portfolio website.
 
 </div>
 
-<!-- CONTRIBUTION -->
+<!-- ==================== ACTIVITY ==================== -->
+
+## Recent GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+<!-- ==================== CONTRIBUTIONS ==================== -->
+
 ## Contribution Activity
 
 <div align="center">
@@ -140,7 +216,8 @@ My personal portfolio website.
 
 </div>
 
-<!-- ACHIEVEMENTS -->
+<!-- ==================== ACHIEVEMENTS ==================== -->
+
 ## GitHub Achievements
 
 <div align="center">
@@ -152,7 +229,46 @@ My personal portfolio website.
 
 </div>
 
-<!-- EXTRA -->
+<!-- ==================== DEV QUOTE ==================== -->
+
+## Developer Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Developer Quote" />
+
+</div>
+
+<!-- ==================== OPTIONAL WAKATIME ==================== -->
+
+<!--
+To enable WakaTime:
+1. Create a WakaTime account.
+2. Configure your coding editor with WakaTime.
+3. Replace YOUR_WAKATIME_USERNAME below with your WakaTime username.
+4. Uncomment the image.
+
+## Coding Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=github_dark&hide_border=true&layout=compact" />
+
+</div>
+-->
+
+<!-- ==================== OPTIONAL SPOTIFY ==================== -->
+
+
+## Currently Listening
+
+<div align="center">
+
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7ihf4pmgellfjgse4pvgw2f02?&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false" />
+
+</div>
+<!-- ==================== MORE ABOUT ME ==================== -->
+
 ## A Little More About Me
 
 <details>
@@ -175,20 +291,34 @@ My personal portfolio website.
 <br/>
 
 - Developing AUVRA
-- Improving software engineering skills
 - Exploring Android development
+- Improving software engineering skills
 - Experimenting with cross-platform development
+- Continuing Android system development
 
 </details>
 
-<!-- FOOTER -->
+<!-- ==================== CONTACT ==================== -->
+
+## Connect With Me
+
 <div align="center">
 
-## Thanks for stopping by!
+<a href="https://github.com/xPutraGm">
+<img src="https://img.shields.io/badge/GitHub-xPutraGm-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=xPutraGm&style=flat&color=30363d&label=PROFILE+VIEWS" />
 
 <br/><br/>
+
+**Building software that makes an impact.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363D,100:0D1117&height=100&section=footer" width="100%" />
 
