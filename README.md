@@ -265,7 +265,7 @@ To enable WakaTime:
 
 <div align="center">
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7ihf4pmgellfjgse4pvgw2f02?&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false"/>
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=7ihf4pmgellfjgse4pvgw2f02&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://open.spotify.com/user/7ihf4pmgellfjgse4pvgw2f02?si=702052d4c05c4664)
 
 </div>
 <!-- ==================== MORE ABOUT ME ==================== -->
