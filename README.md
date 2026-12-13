@@ -198,11 +198,12 @@ Working on applications, independent projects, and improving software engineerin
 
 <!-- ==================== ACTIVITY ==================== -->
 
+
 ## Recent GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://gitshine.com/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Recent GitHub Activity" />
 
 </div>
 
@@ -264,7 +265,7 @@ To enable WakaTime:
 
 <div align="center">
 
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7ihf4pmgellfjgse4pvgw2f02?&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false" />
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=7ihf4pmgellfjgse4pvgw2f02?&cover_image=true&theme=default&show_offline=false&background_color=0d1117&interchange=false"/>
 
 </div>
 <!-- ==================== MORE ABOUT ME ==================== -->
