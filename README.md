@@ -202,7 +202,7 @@ Working on applications, independent projects, and improving software engineerin
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
