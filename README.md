@@ -1,14 +1,12 @@
-<!-- ==================== HEADER ==================== -->
+# Manggala Putra
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=190&section=header&text=Manggala%20Putra&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Independent%20Builder&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:30363D&height=190&section=header&text=Manggala%20Putra&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20Independent%20Builder&descAlignY=58&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:30363D\&height=190\&section=header\&text=Manggala%20Putra\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Developer%20%7C%20Independent%20Builder\&descAlignY=58\&descSize=16\&animation=fadeIn)" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Building+software+that+makes+an+impact.;Exploring+technology+beyond+the+surface.;Always+building.+Always+learning." alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=Building+software+that+makes+an+impact.;Exploring+technology+beyond+the+surface.;Always+building.+Always+learning](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=15\&duration=3000\&pause=1000\&color=8B949E\&center=true\&vCenter=true\&width=500\&lines=Building+software+that+makes+an+impact.;Exploring+technology+beyond+the+surface.;Always+building.+Always+learning)." alt="Typing SVG" />
 
-</div>
-
-<!-- ==================== INTRO ==================== -->
+\</div>
 
 ## About Me
 
@@ -23,168 +21,165 @@ Currently focused on building applications, exploring new ideas, and continuousl
 - Enjoy experimenting with systems and open-source technologies.
 - Always learning, building, and exploring something new.
 
-<!-- ==================== CURRENTLY BUILDING ==================== -->
-
 ## Currently Building
 
-<table>
-<tr>
-<td width="100%">
+\<div align="center">
 
 ### AUVRA
 
+**A personal music experience, thoughtfully crafted.**
+
 A personal Android music application focused on thoughtful design, smooth playback, and a refined listening experience.
 
-**Status:** Private · In Development
+\<sub>Private Project · In Development\</sub>
 
-</td>
-</tr>
-</table>
-
-<!-- ==================== PROJECTS ==================== -->
+\</div>
 
 ## Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### TWRP for ADVAN XTAB 8004
 
 Custom recovery development for the ADVAN XTAB 8004.
 
-**Focus:** Android · Recovery Development
+`Android` `Recovery` `System Development`
 
-[View Repository](https://github.com/xPutraGm/twrp_advan_xtab_8004)
+[View Repository →](https://github.com/xPutraGm/twrp_advan_xtab_8004)
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### MindrayGO
 
 A completed software project.
 
-**Status:** Completed
+`Software Development`
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\<sub>Completed\</sub>
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### Galvect
 
-A personal project exploring software development.
+A personal software development project.
 
-**Status:** On Hold
+\<sub>On Hold\</sub>
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### Portfolio
 
 My personal portfolio website.
 
-**Status:** On Hold
+\<sub>On Hold\</sub>
 
-</td>
-</tr>
-</table>
-
-<!-- ==================== TECH STACK ==================== -->
+\</td>
+\</tr>
+\</table>
 
 ## Technologies & Tools
 
-<div align="center">
+\<div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,lua&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=kotlin,java,python,js,ts,lua,c,cpp,bash,html,css&theme=dark](https://skillicons.dev/icons?i=kotlin,java,python,js,ts,lua,c,cpp,bash,html,css\&theme=dark)" />
 
-### Development Tools
+### Frameworks & Development
 
-<img src="https://skillicons.dev/icons?i=androidstudio,gradle,git,github,vscode,idea&theme=dark" />
+\<img src="[https://skillicons.dev/icons?i=react,gradle,cmake&theme=dark](https://skillicons.dev/icons?i=react,gradle,cmake\&theme=dark)" />
 
-### Platforms
+`Jetpack Compose` · `Compose Multiplatform` · `JNI`
 
-<img src="https://skillicons.dev/icons?i=android,linux,windows&theme=dark" />
+### IDEs & Developer Tools
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=androidstudio,idea,vscode,git,github&theme=dark](https://skillicons.dev/icons?i=androidstudio,idea,vscode,git,github\&theme=dark)" />
 
-<!-- ==================== ANALYTICS ==================== -->
+`NetBeans`
+
+### Platforms & Systems
+
+\<img src="[https://skillicons.dev/icons?i=android,linux,windows&theme=dark](https://skillicons.dev/icons?i=android,linux,windows\&theme=dark)" />
+
+`ADB` · `Fastboot` · `Magisk` · `TWRP` · `LineageOS`
+
+\</div>
 
 ## GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=xPutraGm&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=xPutraGm&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=xPutraGm\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true\&rank_icon=github)" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xPutraGm&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
+\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=xPutraGm&layout=compact&theme=github_dark&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=xPutraGm\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=10)" />
 
-<br/>
+\<br/>
 
-<img src="https://streak-stats.demolab.com?user=xPutraGm&theme=github-dark-blue&hide_border=true&background=0D1117" />
+\<img src="[https://streak-stats.demolab.com?user=xPutraGm&theme=github-dark-blue&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=xPutraGm\&theme=github-dark-blue\&hide_border=true\&background=0D1117)" />
 
-</div>
-
-<!-- ==================== ACTIVITY ==================== -->
+\</div>
 
 ## Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+\<img src="[https://raw.githubusercontent.com/xPutraGm/xPutraGm/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/xPutraGm/xPutraGm/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake" />
 
-</div>
+\</div>
 
-<!-- ==================== ACHIEVEMENTS ==================== -->
+## GitHub Achievements
 
-## Achievements
+\<div align="center">
 
-<div align="center">
+|     Achievement     |  Status  |
+| :-----------------: | :------: |
+|      Pull Shark     | Unlocked |
+| Pair Extraordinaire | Unlocked |
 
-<img src="https://github-profile-trophy.vercel.app/?username=xPutraGm&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+\</div>
 
-</div>
+## A Little More About Me
 
-<!-- ==================== MORE ==================== -->
+\<details>
+\<summary>\<b>Interests & Development\</b>\</summary>
 
-<details>
-<summary><b>More about my development journey</b></summary>
-
-<br/>
-
-I enjoy exploring different areas of technology, from application development to understanding operating systems and Android internals.
-
-Some of my interests include:
+\<br/>
 
 - Mobile application development
 - Android system customization
 - Software architecture
 - Open-source technologies
-- Developer tooling
+- Linux and system internals
+- Building independent software products
 
-</details>
+\</details>
 
-<details>
-<summary><b>GitHub achievements</b></summary>
+\<details>
+\<summary>\<b>Current Focus\</b>\</summary>
 
-<br/>
+\<br/>
 
-- Pull Shark
-- Pair Extraordinaire
+- Developing AUVRA
+- Improving software engineering skills
+- Exploring Android development
+- Experimenting with cross-platform development
 
-</details>
+\</details>
 
-<!-- ==================== FOOTER ==================== -->
+\<div align="center">
 
-<div align="center">
+## Thanks for stopping by!
 
-### Let's build something meaningful.
+\<img src="[https://komarev.com/ghpvc/?username=xPutraGm&style=flat&color=30363d&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=xPutraGm\&style=flat\&color=30363d\&label=PROFILE+VIEWS)" />
 
-<img src="https://komarev.com/ghpvc/?username=xPutraGm&style=flat&color=30363d&label=PROFILE+VIEWS" />
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:30363D,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:30363D,100:0D1117\&height=100\&section=footer)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:30363D,100:0D1117&height=100&section=footer" width="100%" />
-
-</div>
+\</div>
