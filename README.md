@@ -186,9 +186,9 @@ Working on applications, independent projects, and improving software engineerin
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=xPutraGm&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" />
+<img height="160" src="https://raw.githubusercontent.com/xPutraGm/xPutraGm/master-branch/cards/github-stats.svg" alt="GitHub Stats" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xPutraGm&layout=compact&theme=github_dark&hide_border=true&langs_count=10" />
+<img height="160" src="https://raw.githubusercontent.com/xPutraGm/xPutraGm/master-branch/cards/top-languages.svg" alt="Most Used Languages" />
 
 <br/>
 
@@ -203,7 +203,7 @@ Working on applications, independent projects, and improving software engineerin
 
 <div align="center">
 
-<img src="https://gitshine.com/graph?username=xPutraGm&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Recent GitHub Activity" />
+<img src="https://raw.githubusercontent.com/xPutraGm/xPutraGm/master-branch/cards/recent-activity.svg" width="100%" alt="Recent GitHub Activity" />
 
 </div>
 
