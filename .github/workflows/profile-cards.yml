@@ -1,9 +1,14 @@
-name: GitHub Profile Summary Cards
+name: GitHub Profile Cards
 
 on:
   schedule:
     - cron: "37 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [master-branch]
+    paths:
+      - "scripts/profile_cards.py"
+      - ".github/workflows/profile-cards.yml"
 
 permissions:
   contents: write
@@ -15,28 +20,29 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
-      - name: generate cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
         with:
-          USERNAME: xPutraGm
-          UTC_OFFSET: 7
-          THEME: github_dark
-          AUTO_PUSH: false
+          python-version: "3.12"
 
-      - name: publish cards
+      - name: generate cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_CARDS_TOKEN }}
+          USERNAME: xPutraGm
+          OUT_DIR: cards
+        run: python scripts/profile_cards.py
+
+      - name: publish
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output
+          git add cards
           if git diff --cached --quiet; then
             echo "no changes"
             exit 0
           fi
-          git commit -m "chore: refresh profile summary cards"
+          git commit -m "chore: refresh profile cards"
           git push
